@@ -1,180 +1,157 @@
-#
-# Be aware that even a small syntax error here can lead to failures in output.
-#
+# ─── UI strings ────────────────────────────────────────────────────────────────
+# Edit any label or sentence here. The templates read everything from this file.
+ui:
 
-sidebar:
-    about: False # set to False or comment line if you want to remove the "how to use?" in the sidebar
-    education: True # set to False if you want education in main section instead of in sidebar
+  # Navigation
+  nav_about_en:        "About"
+  nav_about_es:        "Sobre mí"
+  nav_experience_en:   "Experience"
+  nav_experience_es:   "Experiencia"
+  nav_skills_en:       "Skills"
+  nav_skills_es:       "Habilidades"
+  nav_contact_en:      "Contact"
+  nav_contact_es:      "Contacto"
 
-    # Profile information
-    name: Alicia Alcaide
-    tagline: Data Analyst
-    avatar: profile.png  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+  # Hero
+  greeting_en:         "Hi, I'm"
+  greeting_es:         "Hola, soy"
+  btn_contact_en:      "Get in touch"
+  btn_contact_es:      "Contactar"
+  btn_cv_en:           "Download CV"
+  btn_cv_es:           "Descargar CV"
 
-    # Sidebar links
-    email: alcaidelaserna@gmail.com
-    #phone: 012 345 6789
-    #website: blog.webjeda.com #do not add http://
-    linkedin: alicialcaide
-    #xing: alandoe
-    #github: sharu725
-    #telegram: # add your nickname without '@' sign
-    #gitlab:
-    #bitbucket:
-    twitter: '@alicialcaide'
-    #stack-overflow: # Number/Username, e.g. 123456/alandoe
-    #codewars:
-    #goodreads: # Number-Username, e.g. 123456-alandoe
-    pdf: https://drive.google.com/file/d/1w-_12jDQmcjLWbW8xJg01LP-7OXU2Ug7/view?usp=sharing
+  # About section
+  about_label_en:      "About me"
+  about_label_es:      "Sobre mí"
+  about_title_en:      "Background"
+  about_title_es:      "Background"
+  meta_location_en:    "Location"
+  meta_location_es:    "Ubicación"
+  meta_location_val:   "Spain"
 
-    languages:
-      - idiom: Spanish
-        level: Native
+  # Experience section
+  exp_label_en:        "Career"
+  exp_label_es:        "Trayectoria"
+  exp_title_en:        "Work Experience"
+  exp_title_es:        "Experiencia Profesional"
 
-      - idiom: English
-        level: Professional
+  # Skills section
+  skills_label_en:     "Skills"
+  skills_label_es:     "Habilidades"
+  skills_title_en:     "Skills & Tools"
+  skills_title_es:     "Skills & Herramientas"
 
-      #- idiom: French
-      #  level: Professional
+  # Contact section
+  contact_label_en:    "Contact"
+  contact_label_es:    "Contacto"
+  contact_title_en:    "Let's talk"
+  contact_title_es:    "Hablemos"
+  contact_lead_en:     "Have a data project in mind or want to connect? Feel free to reach out."
+  contact_lead_es:     "¿Tienes un proyecto de datos en mente o quieres conectar? No dudes en escribirme."
 
-    interests:
-      - item: Photography
-        link: https://www.flickr.com/photos/alialcaide
+  # Footer
+  footer_en:           "Made with love"
+  footer_es:           "Hecho con cariño"
 
-      #- item: Snowboarding
-        #link:
+# ───────────────────────────────────────────────────────────────────────────────
+personal:
+  name: Alicia Alcaide
+  tagline_en: Senior Data Analyst · AI Enthusiast · University Lecturer
+  tagline_es: Senior Data Analyst · Entusiasta de IA · Docente Universitaria
+  bio_en: >
+    I turn data into decisions — and complexity into clarity.
+    With 6+ years working across global teams, I help organizations unlock the real value hidden in their data, combining technical depth with a sharp business mindset.
+    Always learning. Always curious. Always looking for the next challenge.
+    ↓ Get to know me
+  bio_es: >
+    Convierto datos en decisiones — y la complejidad en claridad.
+    Con más de 6 años de experiencia en equipos globales, ayudo a organizaciones a descubrir el valor real que esconden sus datos, combinando visión técnica con mentalidad de negocio.
+    Siempre aprendiendo. Siempre curiosa. Siempre buscando el siguiente reto.
+    ↓ Conóceme mejor
+  background_en: >
+    My journey into data started from an unlikely place — a Business Management degree and a growing obsession with what technology could do with numbers. That pivot shaped everything: how I think, how I solve problems, and how I bridge the gap between raw data and real business impact.
+    I  currently work at IKEA's Global Digital Group and lecture at UNIR, combining hands-on data work with a passion for teaching. Certified by Microsoft, MicroStrategy, and Google — and always chasing the next thing to learn.
+  background_es: >
+    Mi camino hacia el dato empezó desde un lugar poco obvio — una carrera en Administración de Empresas y una curiosidad creciente por lo que la tecnología podía hacer con los números. Ese giro lo marcó todo: cómo pienso, cómo resuelvo problemas y cómo conecto el dato con el impacto real en el negocio.
+    Hoy trabajo en el equipo global de IKEA y soy docente en UNIR, combinando el trabajo con los datos y las ganas de enseñar. Certificada por Microsoft, MicroStrategy y Google — y siempre con algo nuevo entre manos.
+  email: alcaidelaserna@gmail.com
+  linkedin: alicialcaide
+  twitter: alicialcaide
+  avatar: profile.png
+  pdf: https://drive.google.com/file/d/1w-_12jDQmcjLWbW8xJg01LP-7OXU2Ug7/view?usp=sharing
 
-      #- item: Cooking
-        #link:
-
-career-profile:
-    title: About me
-    summary: |
-      Business Technology & Processes Consultant, specialized in Data Analysis, Big Data frameworks and
-      Business Intelligence tools. Experience working in several clients: financial services, hospitality, start-up
-      company. Enthusiastic about new technologies and IoT, focused on time management and productivity, as
-      well as continuous improvement through learning.
-education:
-    - degree: Master in Business Intelligence & Big Data
-      university: Universitat Oberta de Catalunya
-      time: 2018 - 2020
-      details: |
-        - Data Analytics - Machine Learning, Data Mining and Data Science
-        - Data Management
-        - Big Data - Batch and Streaming Processing
-    - degree: Bachelor in Business Management
-      university: University of Málaga
-      time: 2013 - 2017
-      details: |
-        Project Manager - Incoming Global Intenship Program - AIESEC
-           - Self Managed Learning - IKEA Málaga Talento
-           - Project Manager - Erasmus+ Youth Exchange
-           - Driving local companies to build digital presence - Google Activa tu
-            Ciudad
-Projects:
 experiences:
-    - role: Data Analyst
-      time: Feb 2022 - Present
-      company: IKEA
-      details: |
-        Strong knowledge of and experience with reporting packages, databases, programming.
-        Knowledge of statistics and experience using statistical packages for analyzing datasets.
-        Strong analytical skills with the ability to collect, organize, analyze, and disseminate significant amounts of information with attention to detail and accuracy.
-        Adept at queries, report writing and presenting findings.
-        - Interpret data, analyze results using statistical techniques and provide ongoing reports
-        - Acquire data from primary or secondary data sources and maintain databases/data systems
-        - Identify, analyze, and interpret trends or patterns in complex data sets
-        - Filter and “clean” data by reviewing computer reports, printouts, and performance indicators to locate and correct code problems
-        - Work with management to prioritize business and information needs
-        - Locate and define new process improvement opportunities
-    - role: BI & Big Data Consultant
-      time: Nov 2018 - Jan 2022
-      company: Minsaiy by Indra
-      details: |
-        Knowledge of R, SQL and Python. Familiar with Agile methodology.
-        Technical leader in Microstrategy and Power BI projects, familiarity with BI tools (Google Data Studio)
-          - Interpret data, analyze results using statistical techniques and provide ongoing reports
-          - Develop and implement databases, data collection systems, data analytics and other strategies that
-            optimize statistical efficiency and quality
-          - Identify, analyze, and interpret trends or patterns in complex data sets
-          - Work with management to prioritize business and information needs
-          - Leading and developing a team of data analysts
-          - Oversee all analytics operations to correct discrepancies and ensure quality
-    - role: Corporate Accountant
-      time: 2017 - 2018
-      company: Pinar Apartments | Knockout Solutions
-      details: |
-        Proficient in spreadsheets, databases, MS Office, financial software applications and reporting tools (Power BI)
-          - Consolidate and analyze financial data (budgets, income statement forecasts, etc) taking into account
-            company’s goals and financial standing
-#projects:
-#    title: Projects
-#    intro: >
-#      You can list your side projects or open source libraries in this
-#      section. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-#      Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
-#    assignments:
-#      - title: Velocity
-#        link: "#hook"
-#        tagline: "A responsive website template designed to help startups promote, market and sell their products."
-#
-#      - title: DevStudio
-#        link: "#"
-#        tagline: "A responsive website template designed to help web developers/designers market their services."
-#
-#      - title: Tempo
-#        link: "#"
-#        tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
-#
-#      - title: Atom
-#        link: "#"
-#        tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
-#
-#      - title: Delta
-#        link: "#"
-#        tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
-#
-#publications:
-#    title: Publications
-#    intro: |
-#      You can list your publications in this section. Lorem ipsum dolor sit
-#      amet, consectetur adipiscing elit. Vestibulum et ligula in nunc
-#      bibendum fringilla a eu lectus.
-#    papers:
-#      - title: The Art of Computer Programming
-#        link: "#"
-#        authors: Donald E. Knuth
-#        conference: Addison-Wesley, 1968
-#
-#      - title: "Genetic Programming III: Darwinian Invention &amp; Problem Solving"
-#        link: "#"
-#        authors: Koza, J.R., Andre, D., Bennett, F.H., Keane, M.A.
-#        conference: "Morgan Kaufmann Publishers Inc., San Francisco, CA, USA, 1st edn. (1999)"
-#
-#      - title: A syntax directed compiler for Algol 60
-#        link: "#"
-#        authors: Edgar T. Irons
-#        conference: "Comm. ACM 4 (1961), 51–55"
-#
-#skills:
-    #title: Skills &amp; Proficiency
+  - role_en: Senior Data Analyst
+    role_es: Senior Data Analyst
+    time_en: Feb 2022 - Present
+    time_es: Feb 2022 - Actualidad
+    company: IKEA
+    details_en:
+      - Interpret data and generate reports using statistical techniques
+      - Acquire and maintain databases and data systems
+      - Identify and analyse trends in complex datasets
+      - Collaborate with business teams to prioritise information needs
+    details_es:
+      - Interpretacion de datos y generacion de informes con tecnicas estadisticas
+      - Adquisicion y mantenimiento de bases de datos y sistemas de informacion
+      - Identificacion y analisis de tendencias en conjuntos de datos complejos
+      - Colaboracion con equipos de negocio para priorizar necesidades de informacion
 
-    #- Analytical mind and business acumen
-    #- Strong math skills
-    #- Problem-solving aptitude
-    #- Excellent communication and presentation skills
-    ##toolset:
-    #  - name: Analytical mind and business acumen
-    #    #level: 98%
-    #
-    #  - name: Strong math skills
-    #    #level: 98%
-    #
-    #  - name: Problem-solving aptitude
-    #    #level: 98%
-    #
-    #  - name: Excellent communication and presentation skills
-    #    #level: 95%
+  - role_en: "Lecturer - Data Strategy and Data-Driven Management"
+    role_es: "Profesora - Estrategia y Gestion Basada en Datos"
+    time_en: 2023 - Present
+    time_es: 2023 - Actualidad
+    company: "UNIR - Universidad Internacional de La Rioja"
+    details_en:
+      - Online university teaching on data strategy and data-driven management
+    details_es:
+      - Docencia en entorno universitario online sobre estrategia y gestion basada en datos
 
-footer: >
-    Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
+  - role_en: BI & Big Data Consultant
+    role_es: BI & Big Data Consultant
+    time_en: Nov 2018 - Jan 2022
+    time_es: Nov 2018 - Ene 2022
+    company: Minsait by Indra
+    details_en:
+      - Technical lead on MicroStrategy and Power BI projects
+      - Development and implementation of databases and analytics strategies
+      - Direction and development of a data analysts team
+      - Oversight of analytics operations to ensure quality
+    details_es:
+      - Liderazgo tecnico en proyectos de MicroStrategy y Power BI
+      - Desarrollo e implementacion de bases de datos y estrategias de analisis
+      - Direccion y desarrollo de equipo de analistas de datos
+      - Supervision de operaciones de analitica para garantizar la calidad
+
+  - role_en: Corporate Accountant
+    role_es: Corporate Accountant
+    time_en: 2017 - 2018
+    time_es: 2017 - 2018
+    company: Pinar Apartments / Knockout Solutions
+    details_en:
+      - Consolidation and analysis of financial data
+      - Reporting with Power BI and financial analysis tools
+    details_es:
+      - Consolidacion y analisis de datos financieros
+      - Reporting con Power BI y herramientas de analisis financiero
+
+skills:
+  - category_en: "Analysis & BI"
+    category_es: "Análisis & BI"
+    items: [SQL, Python, R, "Power BI", MicroStrategy, "Google Data Studio"]
+  - category_en: "Data Engineering"
+    category_es: "Ingeniería de Datos"
+    items: ["Big Data", ETL, Databricks, Azure, "Machine Learning", "Data Mining"]
+  - category_en: "Methods & Tools"
+    category_es: "Métodos & Herramientas"
+    items: ["Agile / Scrum", Excel, Git, Tableau, Statistics]
+
+languages:
+  - name_en: "Spanish"
+    name_es: "Español"
+    level_en: Native
+    level_es: Nativo
+  - name_en: "English"
+    name_es: "Inglés"
+    level_en: Professional
+    level_es: Profesional

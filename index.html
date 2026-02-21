@@ -2,17 +2,179 @@
 layout: default
 ---
 
+{%- assign p  = site.data.data.personal -%}
+{%- assign ui = site.data.data.ui -%}
 
-{% include career-profile.html %}
+<!-- Hero -->
+<section id="hero">
+  <div class="container">
+    <p class="greeting">
+      <span class="t-en">{{ ui.greeting_en }}</span>
+      <span class="t-es">{{ ui.greeting_es }}</span>
+    </p>
+    <h1>{{ p.name }}</h1>
+    <p class="tagline">
+      <span class="t-en">{{ p.tagline_en }}</span>
+      <span class="t-es">{{ p.tagline_es }}</span>
+    </p>
+    <p class="bio">
+      <span class="t-en">{{ p.bio_en }}</span>
+      <span class="t-es">{{ p.bio_es }}</span>
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary">
+        <span class="t-en">{{ ui.btn_contact_en }}</span>
+        <span class="t-es">{{ ui.btn_contact_es }}</span>
+      </a>
+      <a href="https://linkedin.com/in/{{ p.linkedin }}" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+      {% if p.pdf %}
+      <a href="{{ p.pdf }}" target="_blank" rel="noopener" class="btn btn-outline">
+        <span class="t-en">{{ ui.btn_cv_en }}</span>
+        <span class="t-es">{{ ui.btn_cv_es }}</span>
+      </a>
+      {% endif %}
+    </div>
+  </div>
+</section>
 
-{% unless site.data.data.sidebar.education %}
-  {% include education.html %}
-{% endunless %}
+<!-- About -->
+<section id="about">
+  <div class="container">
+    <p class="section-label">
+      <span class="t-en">{{ ui.about_label_en }}</span>
+      <span class="t-es">{{ ui.about_label_es }}</span>
+    </p>
+    <h2 class="section-title">
+      <span class="t-en">{{ ui.about_title_en }}</span>
+      <span class="t-es">{{ ui.about_title_es }}</span>
+    </h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          <span class="t-en">{{ p.background_en }}</span>
+          <span class="t-es">{{ p.background_es }}</span>
+        </p>
+      </div>
+      <div class="about-meta">
+        <div class="meta-item">
+          <span>Email</span>
+          <span><a href="mailto:{{ p.email }}">{{ p.email }}</a></span>
+        </div>
+        {% for lang in site.data.data.languages %}
+        <div class="meta-item">
+          <span>
+            <span class="t-en">{{ lang.name_en }}</span>
+            <span class="t-es">{{ lang.name_es }}</span>
+          </span>
+          <span>
+            <span class="t-en">{{ lang.level_en }}</span>
+            <span class="t-es">{{ lang.level_es }}</span>
+          </span>
+        </div>
+        {% endfor %}
+        <div class="meta-item">
+          <span>
+            <span class="t-en">{{ ui.meta_location_en }}</span>
+            <span class="t-es">{{ ui.meta_location_es }}</span>
+          </span>
+          <span>{{ ui.meta_location_val }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-{% include experiences.html %}
+<!-- Experience -->
+<section id="experience">
+  <div class="container">
+    <p class="section-label">
+      <span class="t-en">{{ ui.exp_label_en }}</span>
+      <span class="t-es">{{ ui.exp_label_es }}</span>
+    </p>
+    <h2 class="section-title">
+      <span class="t-en">{{ ui.exp_title_en }}</span>
+      <span class="t-es">{{ ui.exp_title_es }}</span>
+    </h2>
+    <div class="experience-list">
+      {% for exp in site.data.data.experiences %}
+      <div class="exp-item">
+        <div class="exp-time">
+          <span class="t-en">{{ exp.time_en }}</span>
+          <span class="t-es">{{ exp.time_es }}</span>
+        </div>
+        <div class="exp-body">
+          <p class="exp-role">
+            <span class="t-en">{{ exp.role_en }}</span>
+            <span class="t-es">{{ exp.role_es }}</span>
+          </p>
+          <p class="exp-company">{{ exp.company }}</p>
+          <ul class="exp-details t-en">
+            {% for detail in exp.details_en %}<li>{{ detail }}</li>{% endfor %}
+          </ul>
+          <ul class="exp-details t-es">
+            {% for detail in exp.details_es %}<li>{{ detail }}</li>{% endfor %}
+          </ul>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
 
-{% include projects.html %}
+<!-- Skills -->
+<section id="skills">
+  <div class="container">
+    <p class="section-label">
+      <span class="t-en">{{ ui.skills_label_en }}</span>
+      <span class="t-es">{{ ui.skills_label_es }}</span>
+    </p>
+    <h2 class="section-title">
+      <span class="t-en">{{ ui.skills_title_en }}</span>
+      <span class="t-es">{{ ui.skills_title_es }}</span>
+    </h2>
+    <div class="skills-grid">
+      {% for category in site.data.data.skills %}
+      <div class="skill-category">
+        <h3>
+          <span class="t-en">{{ category.category_en }}</span>
+          <span class="t-es">{{ category.category_es }}</span>
+        </h3>
+        <div class="skill-tags">
+          {% for item in category.items %}<span>{{ item }}</span>{% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
 
-{% include publications.html %}
-
-{% include skills.html %}
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <p class="section-label">
+      <span class="t-en">{{ ui.contact_label_en }}</span>
+      <span class="t-es">{{ ui.contact_label_es }}</span>
+    </p>
+    <h2 class="section-title">
+      <span class="t-en">{{ ui.contact_title_en }}</span>
+      <span class="t-es">{{ ui.contact_title_es }}</span>
+    </h2>
+    <div class="contact-content">
+      <p class="contact-lead">
+        <span class="t-en">{{ ui.contact_lead_en }}</span>
+        <span class="t-es">{{ ui.contact_lead_es }}</span>
+      </p>
+      <div class="contact-links">
+        <a href="mailto:{{ p.email }}">
+          <span class="label">Email</span>{{ p.email }}
+        </a>
+        <a href="https://linkedin.com/in/{{ p.linkedin }}" target="_blank" rel="noopener">
+          <span class="label">LinkedIn</span>linkedin.com/in/{{ p.linkedin }}
+        </a>
+        <a href="https://twitter.com/{{ p.twitter }}" target="_blank" rel="noopener">
+          <span class="label">Twitter/X</span>@{{ p.twitter }}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

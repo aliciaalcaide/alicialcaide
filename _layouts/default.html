@@ -1,25 +1,76 @@
----
-#Add "layout: compress" here to compress the html code
----
 <!DOCTYPE html>
-<!--[if IE 8]> <html lang="en" class="ie8"> <![endif]-->
-<!--[if IE 9]> <html lang="en" class="ie9"> <![endif]-->
-<!--[if !IE]><!--> <html lang="en"> <!--<![endif]-->
-{% include head.html %}
-
+<html lang="en" class="lang-en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <meta property="og:title" content="{{ site.title }}">
+  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:type" content="website">
+  <!-- Apply saved language before render to prevent flash -->
+  <script>
+    (function() {
+      var lang = localStorage.getItem('site-lang') || 'en';
+      document.documentElement.className = 'lang-' + lang;
+      document.documentElement.lang = lang;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
 <body>
-  <div class="wrapper">
-    {% include sidebar.html %}
 
-    <div class="main-wrapper">
-        {{ content }}
+  {%- assign ui = site.data.data.ui -%}
+
+  <header class="nav-header">
+    <nav>
+      <span class="nav-logo">{{ site.data.data.personal.name }}</span>
+      <ul>
+        <li><a href="#about">
+          <span class="t-en">{{ ui.nav_about_en }}</span>
+          <span class="t-es">{{ ui.nav_about_es }}</span>
+        </a></li>
+        <li><a href="#experience">
+          <span class="t-en">{{ ui.nav_experience_en }}</span>
+          <span class="t-es">{{ ui.nav_experience_es }}</span>
+        </a></li>
+        <li><a href="#skills">
+          <span class="t-en">{{ ui.nav_skills_en }}</span>
+          <span class="t-es">{{ ui.nav_skills_es }}</span>
+        </a></li>
+        <li><a href="#contact">
+          <span class="t-en">{{ ui.nav_contact_en }}</span>
+          <span class="t-es">{{ ui.nav_contact_es }}</span>
+        </a></li>
+      </ul>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button class="lang-btn" data-lang="en" aria-pressed="true">
+          <span aria-hidden="true">&#x1F1EC;&#x1F1E7;</span> EN
+        </button>
+        <button class="lang-btn" data-lang="es" aria-pressed="false">
+          <span aria-hidden="true">&#x1F1EA;&#x1F1F8;</span> ES
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; {{ 'now' | date: "%Y" }} {{ site.data.data.personal.name }}</p>
+      <p>
+        <span class="t-en">{{ ui.footer_en }}</span>
+        <span class="t-es">{{ ui.footer_es }}</span>
+      </p>
     </div>
-  </div>
+  </footer>
 
-  {% include footer.html %}
-
-{% include scripts.html %}
+  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
 </body>
-
 </html>
-
